@@ -15,4 +15,4 @@ The project will explore the benefits of using Deep Learning techniques (e.g. re
 4. Now you have to wait until you get the positive feedback from the bwHPC.
 5. Then you have to install MobaXTerm as shown here: https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access#Login
 6. For the usage you have to be in the VPN of the university. Here the instructions for the usage of the VPN: https://www.uni-mannheim.de/it/anleitungen/vpn/#c124270
-7. Now you can start MobaXTerm and select "Session" then "SSH" and <br> fill out the "Remote name" with "uc2.scc.kit.edu" <br> "User-ID" is "ma_" and you uni id. <br> Then you can connect with the Token and the service passwort you created in STEP B.
+7. Now you can start MobaXTerm and select "Session" then "SSH" and <br> fill out the "Remote name" with "uc2.scc.kit.edu" <br> "User-ID" is "ma_" and your uni id. <br> Then you can connect with the Token and the service passwort you created in STEP B.
