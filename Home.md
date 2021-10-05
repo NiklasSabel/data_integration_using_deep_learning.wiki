@@ -1,6 +1,6 @@
 # BWUniCluster Instructions
 
-You can find all application steps on this side: https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access#Step_B:_Web_Registration.2C_service_password_and_2-factor_authentication
+You can find all application steps on this side: https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access#Registration
 
 1. You need to register with a short abstract on this side: <br>
 https://entitlements.uni-mannheim.de/ <br>
